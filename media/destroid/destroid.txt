@@ -1,0 +1,8 @@
+my-symbian page:
+http://my-symbian.com/maemo/software/applications.php?fldAuto=1646&faq=35
+
+maemo.org page:
+http://talk.maemo.org/showthread.php?t=58837
+
+download package:
+http://repository.maemo.org/extras-devel/pool/fremantle/free/d/destroid/destroid_1.0.2-2_all.deb

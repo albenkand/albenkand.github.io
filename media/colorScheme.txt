@@ -1,0 +1,17 @@
+bg purples:
+rgb(58,34,48)
+rgb(71,39,57)
+rgb(83,47,67)
+rgb(94,53,75)
+rgb(108,62,87)
+
+
+bordue
+rgb(168,20,78)
+
+light purple
+rgb(145,82,163)
+
+
+copyrights text
+rgb(78,72,102)

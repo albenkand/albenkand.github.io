@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Almog B</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/slideshow.css">
+	<link rel="stylesheet" href="css/modal.css">
+	<link rel="stylesheet" href="css/gallery.css">
+	<link rel="stylesheet" href="css/index.css">
+	
+	<script src="js/jquery-3.3.1.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/slideshow.js"></script>
+	<script src="js/modal.js"></script>
+	<script src="js/index.js"></script>
+
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="50">
+
+	<nav class="navbar navbar-inverse navbar-fixed-top myNavbarStyle">
+		<div class="container-fluid">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#topNavbar">
+					<span class="icon-bar navbarText"></span>
+					<span class="icon-bar navbarText"></span>
+					<span class="icon-bar navbarText"></span>                        
+				</button>
+				<a class="navbar-brand navbarText" href="#sectionSlideshow">Almog B</a>
+			</div>
+			<div>
+				<div class="collapse navbar-collapse" id="topNavbar">
+					<ul class="nav navbar-nav">
+						<li><a href="#sectionAlphaStrike" class="navbarText animateTransition">Alpha Strike</a></li>
+						<li><a href="#sectionDestroid" class="navbarText animateTransition">Destroid</a></li>
+						<li><a href="#sectionDB_Updater" class="navbarText animateTransition">DB Updater</a></li>
+						<li><a href="#sectionFindeal" class="navbarText animateTransition">FinDeal</a></li>
+					</ul>
+					<ul class="nav navbar-nav navbar-right">
+						<li><a class="navbarText" href="mailto:almog4@gmail.com"><span class="navbarText glyphicon glyphicon-envelope"></span> Contact me</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</nav>    
+
+	<div id="sectionSlideshow" class="container-fluid mainSection">
+
+		<div class="slideshow-container">
+
+			<div class="mySlide fade transparentTextContainer">
+				<!-- slide media -->
+				<div class="videoContainer">
+    				<img src="media/playBtn.png" class="videoPlayPauseBtn"></img>
+					<video width="100%" style="background-image: url(media/alphastrike/alphastrike2.png);" poster="media/transparent.png">
+						<source src="media/alphastrike/Alpha_Strike_gameplay.mp4" type="video/mp4">
+						Your browser does not support HTML5 video.
+					</video>
+				</div>
+				<!-- transparent text -->
+				<div class="transparentTextContent">
+					<a class="transparentTextHeader animateTransition" href="#sectionAlphaStrike">Alpha Strike</a>
+					<span class="transparentTextBody">3D shooting action game</span>
+				</div>
+			</div>
+
+
+			<div class="mySlide fade transparentTextContainer">
+				<!-- slide media -->
+				<img src="media/destroid/intro.png" style="width:100%">
+				<!-- transparent text -->
+				<div class="transparentTextContent">
+					<a class="transparentTextHeader animateTransition" href="#sectionDestroid">Destroid</a>
+					<span class="transparentTextBody">Astroids blasting game</span>
+				</div>
+			</div>
+
+			<div class="mySlide fade transparentTextContainer">
+				<!-- slide media -->
+				<img src="media/db_updater/update.png" style="width:100%">
+				<!-- transparent text -->
+				<div class="transparentTextContent">
+					<a class="transparentTextHeader animateTransition" href="#sectionDB_Updater">DB Updater</a>
+					<span class="transparentTextBody">Database managing tool</span>
+				</div>
+			</div>
+
+			<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+			<a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+		</div>
+
+		<br>
+
+		<div class="dotCont" style="text-align:center">
+			<span class="dot" onclick="currentSlide(1)"></span> 
+			<span class="dot" onclick="currentSlide(2)"></span> 
+			<span class="dot" onclick="currentSlide(3)"></span> 
+		</div>
+
+
+	</div>
+
+
+
+	<div id="sectionAlphaStrike" class="container-fluid section">
+		<!-- Header -->
+		<div class="header">
+			<h1>Alpha Strike</h1>
+		</div>
+		
+		<!-- Grid -->
+		<div class="row "> 
+			<div class="column mediaImgCont">
+
+				<!-- Gallery -->
+				<div class="galleryContainer" pics="media/alphastrike/alphastrikemainmenu.png;media/alphastrike/alphastrike1.png;media/alphastrike/alphastrike2.png">
+				</div>
+
+			</div>
+		  <div class="column">
+			<h3 class="media-heading">3D shooting action game</h3>
+
+			<p>
+			Alpha Strike is a fast-paced 3D shooting action game in which you move the player with the accelerometer or with the keyboard and shoot with the on-screen joystick or with the keyboard. Your target is to shoot as many robotic enemies as you can while avoiding their attacks and using the health, weapon or shield bonuses. As you kill more enemies, your score gets higher. The game was originally developed (not a port of an existing game). Alpha Strike was programmed initially for the N900 using C++ and later for Linux, MeeGo (Nokia N9/950) and Android. It uses SDL1.2 and OpenGL ES2.0 for the 3D graphics rendering.
+			<br/><br/>
+			Features:
+			<ul>
+				<li>High-res textures</li>
+				<li>Varied and multicolored arenas</li>
+				<li>Keyframe animations for the characgters and game figures</li>
+				<li>Vertex buffer objects, interleaving and indexed arrays for better performance</li>
+				<li>Highscores system</li>
+				<li>Visual effects such as lighting with textures, billboarding, simple reflections and shadows</li>
+				<li>Textured animations with particles effects for explosions, bullet collisions, etc.</li>
+				<li>Sound effects</li>
+			</ul>
+			Platforms: 			
+			<ul>
+				<li>Maemo - fremantle (N900)</li>
+				<li>Meego (N9/N950)</li>
+				<li>Android</li>
+				<li>Linux</li>
+			</ul>
+			Download: <a href="http://repository.maemo.org/extras-devel/pool/fremantle-1.3/free/a/alphastrike/alphastrike_1.1.0-2_armel.deb"><span class="glyphicon glyphicon-download-alt"></span> .deb</a>
+			<br/>
+			Development thread: <a href="http://talk.maemo.org/showthread.php?t=86639" target="_blank">[Announce] Alpha Strike-3D Shooter(1.2.0)</a>
+			</p>
+
+		  </div>  
+		</div>
+	</div>
+
+
+	<div id="sectionDestroid" class="container-fluid section">
+		<!-- Header -->
+		<div class="header">
+			<h1>Destroid</h1>
+		</div>
+		
+		<!-- Grid -->
+		<div class="row"> 
+
+			<div class="column mediaImgCont">
+
+				<!-- Gallery -->
+				<div class="galleryContainer" pics="media/destroid/gp2.png;media/destroid/gp1.png;media/destroid/mainmenu1.png;media/destroid/mainmenu3.png;media/destroid/intro.png;">
+				</div>
+
+			</div>
+
+			<div class="column">
+				<h3 class="media-heading">Astroids blasting game</h3>
+
+				<p>
+					Blast as many astroids as you can to get the best highscore. 
+					You can stir the space ship and shoot with the accelerometer and an on-screen joystick.
+					<br/>
+					<br/>
+					Platforms:
+					<ul>
+						<li>Maemo - fremantle (N900)</li>
+					</ul>
+					Download: <a href="http://repository.maemo.org/extras-devel/pool/fremantle/free/d/destroid/destroid_1.0.2-2_all.deb"><span class="glyphicon glyphicon-download-alt"></span> .deb</a>
+					<br/>
+					Development thread: <a href="http://talk.maemo.org/showthread.php?t=58837" target="_blank">[ANNOUNCE] Destroid - Astroids Blasting Game</a>
+					<br/>
+					My-Symbian page: <a href="http://my-symbian.com/maemo/software/applications.php?fldAuto=1646&faq=35" target="_blank">Destroid  by  Almog .B.</a>
+				</p>
+
+			</div>  
+
+
+		</div>
+
+	</div>
+
+
+
+
+	<div id="sectionDB_Updater" class="container-fluid section">
+
+		<!-- Header -->
+		<div class="header">
+			<h1>DB Updater</h1>
+		</div>
+		
+		<!-- Grid -->
+		<div class="row "> 
+
+			<div class="column mediaImgCont">
+				<div class="galleryContainer" pics="media/db_updater/update.png;media/db_updater/preview.png;media/db_updater/about.png;media/db_updater/assign.png;media/db_updater/connect.png;media/db_updater/main.png">
+				</div>
+
+				<!-- <img src="media/dbMan.png" class="img-rounded media-object mediaImg previewable">-->
+			</div>
+
+			<div class="column">
+				<h3 class="media-heading">Database managing tool</h3>
+
+				<p>
+					GUI tool for updating SQL database tables by other SQL database tables or csv files.
+					The app support MSSQL DB, SQLite3 DB, .csv files.
+					The app was developed in python3 using sqlite3 and odbc libraries and PyQt5 for GUI.
+					<br/>
+					<br/>
+					Platforms:
+					<ul>
+						<li>Linux</li>
+						<li>Windows</li>
+					</ul>
+				</p>
+
+			</div>  
+
+
+		</div>
+	</div>
+
+
+
+	<div id="sectionFindeal" class="container-fluid section">
+
+		<!-- Header -->
+		<div class="header">
+			<h1>FinDeal</h1>
+		</div>
+		
+		<!-- Grid -->
+		<div class="row "> 
+
+			<div class="column mediaImgCont">
+
+				<!-- Gallery -->
+				<div class="galleryContainer" pics="media/findeal/52391.png;media/findeal/52392.png;media/findeal/52393.png;media/findeal/52394.png">
+				</div>
+			
+			<!-- 
+				<div class="galleryContainer">
+					<div class="gallerySlide">
+						<img class="gallerySlideImage previewable" src="media/findeal/52393.png">
+					</div>
+
+					<div class="gallerySeperator"></div>
+
+					<div class="galleryRow">
+						<div class="galleryColumn">
+							<img class="galleryDemo galleryCursor" src="media/findeal/52391.png">
+						</div>
+						<div class="galleryColumn">
+							<img class="galleryDemo galleryCursor" src="media/findeal/52392.png">
+						</div>
+						<div class="galleryColumn">
+							<img class="galleryDemo galleryCursor" src="media/findeal/52393.png">
+						</div>
+						<div class="galleryColumn">
+							<img class="galleryDemo galleryCursor" src="media/findeal/52394.png">
+						</div>
+					</div>
+				</div> 
+			-->
+
+
+			</div>
+
+			<div class="column">
+				<h3 class="media-heading">Online shopping tool</h3>
+
+				<p>
+					Save both time and money by searching your preferred shopping web sites simulteneously, easily and quickly.
+					In order to add search engines, delete search engines, choosing search engines to be shown or to disable them press the options button in the search box and you can optimize the addon to your liking.
+
+					<br/>
+					<br/>
+					Platforms:
+					<ul>
+						<li>Fennec Browser (Firefox mobile)</li>
+					</ul>
+					<a href="https://blog.mozilla.org/mobile/2011/01/20/congrats-mobile-add-ons-cup-winners/" target="_blank">Winner of the Mozilla Firefox mobile (Fennec Browser) add ons cup.</a>
+				</p>
+
+			</div>  
+
+
+		</div>
+
+
+	</div>
+
+
+
+	<!-- Copyrights -->
+	<footer class="page-footer font-small">
+		<div class="copyrights text-center">Created By <a href="index.html">Almog B.</a> <span id="copyrightsYear"></span> Copyright ©</div>
+	</footer>
+
+	<!-- Scroll to top button -->
+	<a href="#sectionSlideshow" id="goTopBtn" title="Top"> <span class="glyphicon glyphicon-arrow-up"></span> </a>
+ 
+
+	<!-- The Image Preview Modal -->
+	<div id="myModal" class="modal">
+
+		<!-- The Close Button -->
+		<span class="modal-close">&times;</span>
+
+		<!-- Modal Content (The Image) -->
+		<img class="modal-content" id="modal-image">
+
+	</div>
+
+</body>
+</html>

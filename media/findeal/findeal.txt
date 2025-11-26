@@ -1,0 +1,15 @@
+Save both time and money by searching your preferred shopping web sites simulteneously, easily and quickly.
+
+
+To activate the FinDeal tab move to the tabs panel and click on the FinDeal icon. 
+To start a new search simply type in the search box and click search. 
+You can close a site tab by clicking on the close Icon.
+In order to add search engines, delete search engines, choosing search engines to be shown or to disable them press the options button in the search box and you can optimize the addon to your liking.
+In order to minimize the search box, just press on its title.
+
+winning announcement:
+https://blog.mozilla.org/mobile/2011/01/20/congrats-mobile-add-ons-cup-winners/
+
+addon page:
+https://addons.mozilla.org/en-US/firefox/addon/findeal/
+

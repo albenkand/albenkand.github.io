@@ -1,0 +1,60 @@
+
+/* Position the image container (needed to position the left and right arrows) */
+.galleryContainer {
+  position: relative;
+}
+
+/* Hide the images by default */
+.gallerySlides {
+  display: none;
+}
+
+/* the image inside the gallery main slide */
+.gallerySlideImage {
+  width:100%;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.galleryCursor {
+  cursor: pointer;
+}
+
+.gallerySeperator {
+  height: 5px;
+  background-color: rgb(86, 86, 86);
+}
+
+
+.galleryRow {
+  display: flex;
+  justify-content: center;
+  background-color: gray;
+}
+
+.galleryRow:after {
+  content: "";
+  display: table;
+  clear: both;
+
+}
+
+.galleryColumn {
+  float: left;
+  /*width: 25%;*/
+}
+
+/* Add a transparency effect for thumnbail images */
+.galleryRow .galleryDemo {
+  margin-top: 0px;
+}
+
+/* cancel default top margin*/
+.galleryDemo {
+  width:100%;
+  opacity: 0.6;
+  max-height: 100px;
+}
+
+.galleryActive,.galleryDemo:hover {
+  opacity: 1;
+}
